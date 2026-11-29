@@ -11,7 +11,7 @@
   "iot_class": "cloud_push",
   "issue_tracker": "https://github.com/hudsonbrendon/ha-amazon-echo/issues",
   "loggers": ["amazon_echo"],
-  "requirements": ["python-amazon-echo==0.4.1"],
+  "requirements": ["python-amazon-echo @ git+https://github.com/bomba6eu/python-amazon-echo@1ad505b1d76f38f78c405bda7cf6c70cdaf5771e"],
   "version": "0.4.2",
   "zeroconf": ["_spotify-connect._tcp.local.", "_amzn-wplay._tcp.local."]
 }
